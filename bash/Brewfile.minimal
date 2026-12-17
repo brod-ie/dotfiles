@@ -1,0 +1,10 @@
+# Minimal setup for a second account (the ThatApp test user on the
+# MacBook Air): brew bundle --file ~/github/dotfiles/bash/Brewfile.minimal
+brew 'gh'
+cask '1password'
+cask 'claude'
+cask 'claude-code@latest'
+cask 'github'
+cask 'alfred'
+brew 'mas'
+mas 'Amphetamine', id: 937984704
